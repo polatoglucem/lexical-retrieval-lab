@@ -1,0 +1,1 @@
+5,000 synthetic documents, build 0.343s, index search 0.000733s, reference 1.490s; ranking matched.

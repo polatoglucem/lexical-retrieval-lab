@@ -1,0 +1,5 @@
+{"id":"kv","title":"KV cache","text":"Attention keys and values can be cached to avoid repeating projection work during autoregressive inference."}
+{"id":"bpe","title":"Byte pair encoding","text":"Repeated merges build a tokenizer vocabulary from bytes without losing information."}
+{"id":"quant","title":"Weight quantization","text":"Integer scales reduce model weight storage; accuracy depends on quantization error."}
+{"id":"bm25","title":"Lexical retrieval","text":"An inverted index maps a token to documents. BM25 adjusts term frequency for length and rarity."}
+{"id":"grad","title":"Reverse mode autodiff","text":"Track tensor operations and propagate gradient values backwards through a computation graph."}
